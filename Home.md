@@ -124,7 +124,7 @@ MatCalc has a built in multi-purpose plot tool for generating graphs and heat ma
  * [Cluster](Cluster) - Look at the relative expression of a matrix.
  * [Line Graph](Line_Graph) - Generate a line graph from xy data.
  * [Scatter Plot](Scatter_Plot) - Generate a scatter from xy data.
- * [Bar Chart](Bar_Chart) - Generate a bar chart.
+ * [Bar Chart](Bar Chart) - Generate a bar chart.
  * [Stacked Bar Chart](Stacked_Bar_Chart) - Generate a bar chart.
  * [Histogram](Histogram) - Generate a histogram.
  * [Pie Chart](Pie_Chart) - Generate a pie chart.
