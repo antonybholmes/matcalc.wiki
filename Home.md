@@ -1,5 +1,3 @@
-# MatCalc
-
 MatCalc is a tool for visualizing matrices and performing matrix operations without need for programming.
 
 ## Screenshots
