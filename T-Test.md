@@ -1,5 +1,3 @@
-# T-Test
-
 Perform a student T-test between two groups of columns in a matrix. This tool is primarily designed for analyzing the differentially expressed genes in two phenotype in an expression matrix.
 
 ## Instructions
