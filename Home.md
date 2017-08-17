@@ -2,10 +2,6 @@
 
 MatCalc is a tool for visualizing matrices and performing matrix operations without need for programming.
 
-## Table Of Contents
-
-[TOC]
-
 ## Screenshots
 ![matcalc1.png](https://bitbucket.org/repo/Xk7nbz/images/3243561477-matcalc1.png)
 
