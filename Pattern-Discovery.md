@@ -21,9 +21,15 @@ Each gene is considered independently of the others. All of the genes with accep
 8. Choose whether the intersection of phenotype and control genes should be used. This option tests for differential expression in both directions between control and phenotype and then intersects the genes that are moving in either direction. This is the recommended default. If this option is not selected, the union of all genes that are differentially expressed in either direction are used.
 7. Select a delta between 0 and 1. The delta specifies how tightly the phenotype samples should cluster together. The smaller this value, the more similar the phenotype samples must be to each other and the more different from the control samples they must be. A delta of 0.05 is a reasonable starting default.
 8. Choose a minimum number of genes that should be in a given pattern.
-9. If you want to see a heat map of the results, check the **Create plot** option.
-10. If the **Reset history** option is checked. The algorithm will start from the first matrix in your history to do the tests. Thus any modifications, such as as log transform, on your matrix will be ignored. For more details on how the **History** panel works, see [History](History).
-11. You can use the output table from Pattern Discovery to create a classifier to assign other samples between two phenotypes. For more information on Classifiers, see [Classifiers](Classifiers).
+9. Choose a minimum z-score for samples in the pattern.
+10. Choose if the data is log2 transformed or should be log2 transformed before creating patterns.
+11. If you want to see a heat map of the results, check the **Plot** option.
+12. The **Patterns** panel will be loaded into the MatCalc window showing you all of the patterns found.
+13. Choose the pattern options you would like. You can take the intersection or union of as many patterns as available.
+14. If **Merge patterns** is selected. Genes are merged into up and down-regulated sets for the two phenotypes. If this option is switched off, the individual patterns can be displayed stacked on top of each other.
+15. If **Unique samples** is selected, genes are only included once in the results table and plot, no matter how many patterns they occur in.
+16. Patterns can be re-ordered by clicking and holding down the mouse on the three line (burger) icon next to a pattern and dragging to move the item up or down the list. Patterns are rendered in the order given in the panel.
+17. You can use the output table from Pattern Discovery to create a classifier to assign other samples between two phenotypes. For more information on Classifiers, see [Classifiers](Classifiers).
 
 ## Working with patterns
 
