@@ -35,5 +35,6 @@ Each gene is considered independently of the others. All of the genes with accep
 
 When Pattern Discovery runs, it may generate multiple patterns based on the search criteria.
 
+* Samples are numbered **1** to **n** in the order they appear in the matrix.
 * Patterns are split by phenotype and ordered by support and gene size.
-* Patterns are annotated using the following nomenclature: **<3, 100> (2, 4, 6)**. This means the pattern has a support of **3** samples, contains **100** genes, and was formed from samples **2**, **4**, and **6** from the list of input samples (samples are numbered **1** to **n** in the order they appear in the matrix.)
+* Patterns are annotated using the following nomenclature: **<3, 100> (2, 4, 6)**. This means the pattern has a support of **3** samples, contains **100** genes, and was formed from samples **2**, **4**, and **6** from the list of input samples.
