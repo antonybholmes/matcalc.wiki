@@ -35,9 +35,5 @@ Each gene is considered independently of the others. All of the genes with accep
 
 When Pattern Discovery runs, it may generate multiple patterns based on the search criteria.
 
-* A side panel in the main MatCalc window will be created showing you all of the patterns and allowing you to merge them to look for commonality between patterns.
 * Patterns are split by phenotype and ordered by support and gene size.
 * Patterns are annotated using the following nomenclature: **<3, 100> (2, 4, 6)**. This means the pattern has a support of **3**, contains **100** genes and was formed from samples **2**, **4**, and **6** from the list of input samples (samples are numbered **1** to **n** in the order they appear in the matrix.)
-* To take the intersection of some patterns, check the patterns of interest, check **Intersection** button, and choose **Update...** to create the merge of the patterns.
-* To take the union of some patterns, check the patterns of interest, check **Union** button, and choose **Update...**.
-* Checking the **Plot** option will create
