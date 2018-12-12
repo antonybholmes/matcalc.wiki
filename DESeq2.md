@@ -1,5 +1,3 @@
-# DESeq2
-
 Run DESeq2 differential expression without needing to understand R.
 
 ## Instructions
