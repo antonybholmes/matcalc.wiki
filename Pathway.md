@@ -1,5 +1,3 @@
-# Pathway
-
 The Pathway module allows you to take a gene list and ask if it is enriched in a number of known/defined pathways. This feature is similar to the MSigDB Investigate tool provided by Gene Pattern, but it allows to load your own pathways.
 
 ## Instructions
